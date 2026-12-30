@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Hold 2×</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="settings.js"></script>
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <header><img src="icons/48.png" width="38" height="38" alt=""><h1>Hold 2×</h1></header>
+  <main>
+    <h2>Скорость при удержании</h2>
+    <div id="speeds" role="group" aria-label="Скорость">
+      <button value="1.5">1,5×</button><button value="2">2×</button>
+      <button value="2.5">2,5×</button><button value="3">3×</button>
+    </div>
+    <label class="delay" for="delay">Задержка <output id="ms" for="delay"></output></label>
+    <input id="delay" type="range" min="150" max="800" step="50" value="350" aria-label="Задержка, мс">
+    <section>
+      <label>Левая кнопка мыши<input id="mouse" type="checkbox" role="switch"></label>
+      <label>Пробел<input id="space" type="checkbox" role="switch"></label>
+      <label>Индикатор на видео<input id="indicator" type="checkbox" role="switch"></label>
+    </section>
+  </main>
+  <footer><span id="status" role="status">Настройки для всех сайтов</span><button id="reset">Сбросить</button></footer>
+</body>
+</html>
